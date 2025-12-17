@@ -1,0 +1,121 @@
+{
+  "settings": {
+    "postsPerPage": 2,
+    "defaultTag": null
+  },
+  "profile": {
+    "blogOf": "unknown",
+    "name": "My Name",
+    "bio": "Just me, myself and I, exploring the universe of unknownment. I have a heart of love and an interest of lorem ipsum and mauris neque quam blog. I want to share my world with you.",
+    "avatarUrl": "https://www.w3schools.com/w3images/avatar_g.jpg"
+  },
+  "tags": [
+    "Travel",
+    "New York",
+    "London",
+    "IKEA",
+    "NORWAY",
+    "DIY",
+    "Ideas",
+    "Baby",
+    "Family",
+    "News",
+    "Clothing",
+    "Shopping",
+    "Sports",
+    "Games",
+    "Test"
+  ],
+  "posts": [
+    {
+      "id": "title-heading",
+      "title": "TITLE HEADING",
+      "descPrefix": "Title description,",
+      "date": "April 7, 2014",
+      "excerpt": "Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Curabitur blandit tempus porttitor. Cras mattis consectetur purus sit amet fermentum.",
+      "content": "Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Curabitur blandit tempus porttitor. Cras mattis consectetur purus sit amet fermentum. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Donec ullamcorper nulla non metus auctor fringilla. Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nulla vitae elit libero, a pharetra augue.",
+      "imageUrl": "https://www.w3schools.com/w3images/woods.jpg",
+      "href": "post.html",
+      "commentsCount": 0,
+      "tags": [
+        "Travel",
+        "Ideas"
+      ]
+    },
+    {
+      "id": "blog-entry",
+      "title": "BLOG ENTRY",
+      "descPrefix": "Title description,",
+      "date": "April 2, 2014",
+      "excerpt": "Mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat.",
+      "content": "Mauris neque quam, fermentum ut nisl vitae, convallis maximus nisl. Sed mattis nunc id lorem euismod placerat. Vivamus porttitor magna enim, ac accumsan tortor cursus at. Phasellus sed ultricies mi non congue ullam corper. Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Aenean lacinia bibendum nulla sed consectetur.",
+      "imageUrl": "https://www.w3schools.com/w3images/bridge.jpg",
+      "href": "post.html",
+      "commentsCount": 2,
+      "tags": [
+        "News",
+        "Family"
+      ]
+    },
+    {
+      "id": "coffee-notes",
+      "title": "COFFEE NOTES",
+      "descPrefix": "Title description,",
+      "date": "March 28, 2014",
+      "excerpt": "Coffee is mostly water and bad decisions. Here are some thoughts about routines, reading, and why deadlines exist solely to humble us.",
+      "content": "Coffee is mostly water and bad decisions, but it is also the excuse for an entire day of reflection. Here are some thoughts about routines, reading, and why deadlines exist solely to humble us. Pellentesque ornare sem lacinia quam venenatis vestibulum. Sed posuere consectetur est at lobortis. Aenean lacinia bibendum nulla sed consectetur. Donec ullamcorper nulla non metus auctor fringilla.",
+      "imageUrl": "https://www.w3schools.com/w3images/coffee.jpg",
+      "href": "post.html",
+      "commentsCount": 5,
+      "tags": [
+        "DIY",
+        "Ideas"
+      ]
+    },
+    {
+      "id": "mountains",
+      "title": "MOUNTAIN WALK",
+      "descPrefix": "Title description,",
+      "date": "March 15, 2014",
+      "excerpt": "Sometimes you climb a hill for the view, sometimes you climb it because you forgot how legs work. Nature is rude like that.",
+      "content": "Sometimes you climb a hill for the view, sometimes you climb it because you forgot how legs work. Nature is rude like that, but it also rewards you with chilly air and a sense of disproportionate accomplishment. Morbi leo risus, porta ac consectetur ac, vestibulum at eros. Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh.",
+      "imageUrl": "https://www.w3schools.com/w3images/mountains.jpg",
+      "href": "post.html",
+      "commentsCount": 1,
+      "tags": [
+        "NORWAY",
+        "Travel"
+      ]
+    }
+  ],
+  "popularPosts": [
+    {
+      "id": "pop-1",
+      "postId": "title-heading",
+      "name": "Lorem",
+      "sub": "Sed mattis nunc",
+      "thumbUrl": "https://www.w3schools.com/w3images/workshop.jpg"
+    },
+    {
+      "id": "pop-2",
+      "postId": "coffee-notes",
+      "name": "Ipsum",
+      "sub": "Praes tinci sed",
+      "thumbUrl": "https://www.w3schools.com/w3images/gondol.jpg"
+    },
+    {
+      "id": "pop-3",
+      "postId": "blog-entry",
+      "name": "Dorum",
+      "sub": "Ultricies congue",
+      "thumbUrl": "https://www.w3schools.com/w3images/skies.jpg"
+    },
+    {
+      "id": "pop-4",
+      "postId": "mountains",
+      "name": "Mingsum",
+      "sub": "Lorem ipsum dipsum",
+      "thumbUrl": "https://www.w3schools.com/w3images/rock.jpg"
+    }
+  ]
+}
